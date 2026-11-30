@@ -313,7 +313,7 @@
                     "open_issues": 40,
                     "owner": "KimMeen",
                     "repo": "Time-LLM",
-                    "stars": 2720,
+                    "stars": 2721,
                     "topics": [
                       "cross-modal-learning",
                       "cross-modality",
@@ -539,7 +539,7 @@
                     "open_issues": 50,
                     "owner": "thuml",
                     "repo": "Time-Series-Library",
-                    "stars": 13130,
+                    "stars": 13137,
                     "topics": [
                       "deep-learning",
                       "time-series",
@@ -1235,10 +1235,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-04T22:48:24Z",
-                    "open_issues": 519,
+                    "open_issues": 518,
                     "owner": "microsoft",
                     "repo": "qlib",
-                    "stars": 50689,
+                    "stars": 50721,
                     "topics": [
                       "algorithmic-trading",
                       "auto-quant",
@@ -1772,7 +1772,7 @@
                     "open_issues": 9,
                     "owner": "thuml",
                     "repo": "Autoformer",
-                    "stars": 2495,
+                    "stars": 2496,
                     "topics": [
                       "deep-learning",
                       "time-series"
@@ -2259,7 +2259,7 @@
                     "open_issues": 116,
                     "owner": "rtqichen",
                     "repo": "torchdiffeq",
-                    "stars": 6502,
+                    "stars": 6504,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -2537,7 +2537,7 @@
                     "language": "Jupyter Notebook",
                     "license": null,
                     "last_commit": "2022-01-08T05:43:45Z",
-                    "open_issues": 2,
+                    "open_issues": 3,
                     "owner": "ahmedmalaa",
                     "repo": "Fourier-flows",
                     "stars": 16,
@@ -3448,7 +3448,7 @@
                     "language": "Python",
                     "license": null,
                     "last_commit": "2021-11-15T22:08:49Z",
-                    "open_issues": 8,
+                    "open_issues": 9,
                     "owner": "acphile",
                     "repo": "RTSGAN",
                     "stars": 43,
@@ -3845,7 +3845,7 @@
                     "open_issues": 116,
                     "owner": "rtqichen",
                     "repo": "torchdiffeq",
-                    "stars": 6502,
+                    "stars": 6504,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -3948,7 +3948,7 @@
                     "open_issues": 20,
                     "owner": "jakobrunge",
                     "repo": "tigramite",
-                    "stars": 1745,
+                    "stars": 1746,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -4569,7 +4569,7 @@
                     "open_issues": 20,
                     "owner": "khundman",
                     "repo": "telemanom",
-                    "stars": 1206,
+                    "stars": 1208,
                     "topics": [
                       "anomaly-detection",
                       "deep-learning",
@@ -4792,7 +4792,7 @@
                     "id": 231298457,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-24T14:30:46Z",
+                    "last_commit": "2026-11-29T22:07:34Z",
                     "open_issues": 18,
                     "owner": "Davidham3",
                     "repo": "STSGCN",
@@ -5259,7 +5259,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:13:36.507Z",
+    "last_updated": "2026-11-30T20:12:46.430Z",
     "original_repository_info": {
       "archived": false,
       "description": "A professional list of Papers, Tutorials, and Surveys on AI for Time Series in top AI conferences and journals.",
