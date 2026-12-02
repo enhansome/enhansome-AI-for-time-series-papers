@@ -313,7 +313,7 @@
                     "open_issues": 40,
                     "owner": "KimMeen",
                     "repo": "Time-LLM",
-                    "stars": 2721,
+                    "stars": 2723,
                     "topics": [
                       "cross-modal-learning",
                       "cross-modality",
@@ -539,7 +539,7 @@
                     "open_issues": 50,
                     "owner": "thuml",
                     "repo": "Time-Series-Library",
-                    "stars": 13137,
+                    "stars": 13142,
                     "topics": [
                       "deep-learning",
                       "time-series",
@@ -1235,10 +1235,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-04T22:48:24Z",
-                    "open_issues": 518,
+                    "open_issues": 519,
                     "owner": "microsoft",
                     "repo": "qlib",
-                    "stars": 50721,
+                    "stars": 50761,
                     "topics": [
                       "algorithmic-trading",
                       "auto-quant",
@@ -2715,7 +2715,7 @@
                     "open_issues": 35,
                     "owner": "gzerveas",
                     "repo": "mvts_transformer",
-                    "stars": 876,
+                    "stars": 877,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -2736,7 +2736,7 @@
                     "open_issues": 5,
                     "owner": "angus924",
                     "repo": "minirocket",
-                    "stars": 357,
+                    "stars": 358,
                     "topics": [
                       "convolution",
                       "convolutional-kernel",
@@ -2798,7 +2798,7 @@
                     "open_issues": 192,
                     "owner": "zhouhaoyi",
                     "repo": "Informer2020",
-                    "stars": 6543,
+                    "stars": 6542,
                     "topics": [
                       "deep-learning",
                       "forecasting",
@@ -3190,7 +3190,7 @@
                     "open_issues": 23,
                     "owner": "jindongwang",
                     "repo": "transferlearning",
-                    "stars": 14384,
+                    "stars": 14385,
                     "topics": [
                       "deep-learning",
                       "domain-adaptation",
@@ -3945,10 +3945,10 @@
                     "language": "Jupyter Notebook",
                     "license": "GPL-3.0",
                     "last_commit": "2026-01-14T22:41:36Z",
-                    "open_issues": 20,
+                    "open_issues": 21,
                     "owner": "jakobrunge",
                     "repo": "tigramite",
-                    "stars": 1746,
+                    "stars": 1748,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -4022,7 +4022,7 @@
                     "open_issues": 9,
                     "owner": "perslev",
                     "repo": "U-Time",
-                    "stars": 322,
+                    "stars": 324,
                     "topics": [
                       "deep-learning",
                       "fully-convolutional-networks",
@@ -4569,7 +4569,7 @@
                     "open_issues": 20,
                     "owner": "khundman",
                     "repo": "telemanom",
-                    "stars": 1208,
+                    "stars": 1209,
                     "topics": [
                       "anomaly-detection",
                       "deep-learning",
@@ -5259,7 +5259,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:12:46.430Z",
+    "last_updated": "2026-12-02T04:25:37.779Z",
     "original_repository_info": {
       "archived": false,
       "description": "A professional list of Papers, Tutorials, and Surveys on AI for Time Series in top AI conferences and journals.",
