@@ -313,7 +313,7 @@
                     "open_issues": 40,
                     "owner": "KimMeen",
                     "repo": "Time-LLM",
-                    "stars": 2723,
+                    "stars": 2724,
                     "topics": [
                       "cross-modal-learning",
                       "cross-modality",
@@ -511,7 +511,7 @@
                     "open_issues": 61,
                     "owner": "yuqinie98",
                     "repo": "PatchTST",
-                    "stars": 2752,
+                    "stars": 2753,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -539,7 +539,7 @@
                     "open_issues": 50,
                     "owner": "thuml",
                     "repo": "Time-Series-Library",
-                    "stars": 13142,
+                    "stars": 13145,
                     "topics": [
                       "deep-learning",
                       "time-series",
@@ -1235,10 +1235,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-04T22:48:24Z",
-                    "open_issues": 519,
+                    "open_issues": 522,
                     "owner": "microsoft",
                     "repo": "qlib",
-                    "stars": 50761,
+                    "stars": 50803,
                     "topics": [
                       "algorithmic-trading",
                       "auto-quant",
@@ -1385,7 +1385,7 @@
                     "open_issues": 28,
                     "owner": "zhihanyue",
                     "repo": "ts2vec",
-                    "stars": 886,
+                    "stars": 887,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -2256,10 +2256,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2025-04-04T01:06:00Z",
-                    "open_issues": 116,
+                    "open_issues": 119,
                     "owner": "rtqichen",
                     "repo": "torchdiffeq",
-                    "stars": 6504,
+                    "stars": 6505,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -2451,7 +2451,7 @@
                     "open_issues": 6,
                     "owner": "reml-lab",
                     "repo": "mTAN",
-                    "stars": 150,
+                    "stars": 151,
                     "topics": [
                       "irregular-sampling",
                       "missing-data",
@@ -2535,9 +2535,9 @@
                     "homepage": null,
                     "id": 366000356,
                     "language": "Jupyter Notebook",
-                    "license": null,
-                    "last_commit": "2022-01-08T05:43:45Z",
-                    "open_issues": 3,
+                    "license": "MIT",
+                    "last_commit": "2026-12-02T05:52:07Z",
+                    "open_issues": 2,
                     "owner": "ahmedmalaa",
                     "repo": "Fourier-flows",
                     "stars": 16,
@@ -3559,7 +3559,7 @@
                     "open_issues": 27,
                     "owner": "microsoft",
                     "repo": "StemGNN",
-                    "stars": 619,
+                    "stars": 620,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -3842,10 +3842,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2025-04-04T01:06:00Z",
-                    "open_issues": 116,
+                    "open_issues": 119,
                     "owner": "rtqichen",
                     "repo": "torchdiffeq",
-                    "stars": 6504,
+                    "stars": 6505,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -3948,7 +3948,7 @@
                     "open_issues": 21,
                     "owner": "jakobrunge",
                     "repo": "tigramite",
-                    "stars": 1748,
+                    "stars": 1751,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -3969,7 +3969,7 @@
                     "open_issues": 3,
                     "owner": "jsyoon0823",
                     "repo": "TimeGAN",
-                    "stars": 1069,
+                    "stars": 1070,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -4878,7 +4878,7 @@
                     "open_issues": 17,
                     "owner": "VeritasYin",
                     "repo": "STGCN_IJCAI-18",
-                    "stars": 1249,
+                    "stars": 1250,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:25:42.863Z"
@@ -5259,7 +5259,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:25:37.779Z",
+    "last_updated": "2026-12-03T08:59:31.075Z",
     "original_repository_info": {
       "archived": false,
       "description": "A professional list of Papers, Tutorials, and Surveys on AI for Time Series in top AI conferences and journals.",
